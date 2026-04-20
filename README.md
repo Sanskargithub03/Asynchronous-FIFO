@@ -62,7 +62,8 @@ Key features of this implementation:
            └────────────────┘
 ```
 
----
+---<img width="1021" height="649" alt="Screenshot 2026-04-20 125918" src="https://github.com/user-attachments/assets/fd410d8e-0f3e-4985-88ed-9e8e18192b55" />
+
 
 ## File Structure
 
@@ -217,6 +218,8 @@ Time = 5635: Comparison Passed: wr_data = a9 and rd_data = a9
 Any `$error` message in the output indicates a data integrity failure in the CDC path.
 
 ---
+<img width="1516" height="449" alt="Screenshot 2026-04-20 125944" src="https://github.com/user-attachments/assets/c75a166d-f809-4324-b8cb-56f04ec940ac" />
+
 
 ## References
 
